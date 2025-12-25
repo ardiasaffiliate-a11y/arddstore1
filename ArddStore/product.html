@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <title>Detail Produk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="nav-left">
+    <img src="assets/images/products/logo.png" class="logo">
+  </div>
+
+  <nav class="nav-menu">
+    <a href="index.html">BERANDA</a>
+    <a href="#">GAMEPASS</a>
+    <a href="robux.html">TOP UP</a>
+    <a href="#">ITEM</a>
+    <a href="#">LAYANAN JOKI</a>
+    <a href="#">CEK TRANSAKSI</a>
+  </nav>
+  <a href="login.html" style="
+  background:#2196f3;
+  color:#fff;
+  padding:10px 16px;
+  border-radius:8px;
+  font-weight:bold;
+  text-decoration:none;
+">
+Login / Daftar
+</a>
+
+</header>
+
+<!-- ================= STATUS ================= -->
+<div class="status">
+  <span class="dot"></span>
+  <span>Admin Online</span>
+  <span id="clock"></span>
+</div>
+<a href="index.html" class="btn-back">← Kembali</a>
+<STYLE>.btn-back {
+  display: inline-block;
+  margin: 20px;
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background: #2196f3;
+  border-radius: 10px;
+  text-decoration: none;
+}</STYLE>
+
+  <!-- KIRI -->
+  <div class="product-left">
+    <img id="productImage" src="" alt="Produk">
+
+    <button id="toggleDesc" class="btn-secondary">
+      Sembunyikan Deskripsi
+    </button>
+
+    <div id="productDesc" class="seller-desc"></div>
+  </div>
+
+  <!-- KANAN -->
+  <div class="product-right">
+    <h1 id="productName"></h1>
+    <p class="price" id="productPrice"></p>
+
+    <div class="seller-note" id="sellerNote"></div>
+
+    <form id="orderForm">
+      <label>Username Roblox</label>
+      <input type="text" id="username" required>
+
+      <label>Catatan untuk Penjual</label>
+      <textarea id="note"></textarea>
+
+      <button type="submit" class="btn-primary">
+        Order Sekarang
+      </button>
+    </form>
+  </div>
+
+</div>
+<script>function updateClock() {
+  const clock = document.getElementById("clock");
+  const now = new Date();
+  clock.textContent = now.toLocaleTimeString("id-ID");
+}
+
+setInterval(updateClock, 1000);
+updateClock();</script>
+
+<script src="js/products.js"></script>
+<script src="js/product-detail.js"></script>
+</body>
+</html>

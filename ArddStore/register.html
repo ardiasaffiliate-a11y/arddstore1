@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Daftar Akun</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  background:#071e34;
+  font-family:Arial, sans-serif;
+  color:#fff;
+  margin:0;
+}
+.box{
+  max-width:400px;
+  margin:80px auto;
+  background:#0c2a45;
+  padding:25px;
+  border-radius:15px;
+}
+h2{text-align:center;}
+input{
+  width:100%;
+  padding:12px;
+  margin:8px 0 15px;
+  border-radius:8px;
+  border:none;
+}
+button{
+  width:100%;
+  padding:12px;
+  background:#2196f3;
+  border:none;
+  border-radius:999px;
+  font-weight:bold;
+  cursor:pointer;
+}
+a{
+  display:block;
+  text-align:center;
+  margin-top:15px;
+  color:#2196f3;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Daftar</h2>
+
+  <label>No Telpon</label>
+  <input type="tel" id="phone" placeholder="08xxxxxxxxxx">
+
+  <label>Password</label>
+  <input type="password" id="password">
+
+  <label>Konfirmasi Password</label>
+  <input type="password" id="confirm">
+
+  <button onclick="register()">DAFTAR</button>
+
+  <a href="login.html">Sudah punya akun? Login</a>
+</div>
+
+<script>
+function register(){
+  const phone = document.getElementById("phone").value.trim();
+  const pass = document.getElementById("password").value;
+  const confirm = document.getElementById("confirm").value;
+
+  if(phone === "" || pass === "" || confirm === ""){
+    alert("Semua kolom wajib diisi!");
+    return;
+  }
+
+  if(pass !== confirm){
+    alert("Password tidak sama!");
+    return;
+  }
+
+  const user = {
+    phone: phone,
+    password: pass
+  };
+
+  localStorage.setItem("user", JSON.stringify(user));
+  alert("Registrasi berhasil!");
+  window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>

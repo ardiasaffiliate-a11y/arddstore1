@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <title>ArddStoreID - Top Up Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+ 
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="nav-left">
+    <img src="assets/images/products/logo.png" class="logo">
+  </div>
+
+  <nav class="nav-menu">
+    <a href="index.html">BERANDA</a>
+    <a href="#">GAMEPASS</a>
+    <a href="robux.html">TOP UP</a>
+    <a href="#">ITEM</a>
+    <a href="#">LAYANAN JOKI</a>
+    <a href="#">CEK TRANSAKSI</a>
+  </nav>
+  <a href="login.html" id="auth-btn" class="login-btn">Login / Daftar</a>
+<STYLE>.login-btn {
+  display: inline-block;
+  margin: 20px;
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background: #2196f3;
+  border-radius: 10px;
+  text-decoration: none;
+}</STYLE>
+
+</header>
+
+<!-- ================= STATUS ================= -->
+<div class="status">
+  <span class="dot"></span>
+  <span>Admin Online</span>
+  <span id="clock"></span><br><span class="keterangan">   09.00-21.00</span>
+</div>
+
+
+<!-- ================= BANNER ================= -->
+<section class="banner">
+  <img src="assets/images/products/banner.jpg" alt="Banner ArddStore">
+</section>
+
+<!-- ================= MENU MINIMALIST ================= -->
+ <a href="robux.html" style="
+  background:#2196f3;
+  color:#fff;
+  padding:15px 21px;
+  border-radius:8px;
+  font-weight:bold;
+  text-decoration:none;
+">
+Top Up Robux
+</a>
+
+<a href="Gamepass.html" style=
+  "background:#2196f3;
+  color:#fff;
+  padding:15px 21px;
+  border-radius:8px;
+  font-weight:bold;
+  text-decoration:none;">Gamepass</a>
+
+
+
+<!-- ================= SEARCH ================= -->
+<section class="search-box">
+  <input 
+    type="text" 
+    id="searchInput" 
+    placeholder="Cari map Roblox atau produk..."
+  >
+</section>
+
+
+<!-- ================= PRODUK ================= -->
+<section class="section">
+  <h2>Produk Populer</h2>
+  <div id="productList" class="grid"></div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-col">
+      <h4>Peta Situs</h4>
+      <a href="#">Beranda</a>
+      <a href="#">Gamepass</a>
+      <a href="robux.html">Top Up</a>
+      <a href="#">Layanan Joki</a>
+      <a href="#">Cek Transaksi</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Komunitas</h4>
+      <a href="#">Discord</a>
+      <a href="#">Masuk</a>
+      <a href="#">Daftar</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Perusahaan</h4>
+      <a href="#">Kebijakan Privasi</a>
+      <a href="#">Perjanjian Pengguna</a>
+      <a href="#">Pengembalian Dana</a>
+      <a href="#">Kontak Kami</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Pusat Bantuan</h4>
+      <a href="#">Panduan Transaksi</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p class="disclaimer">
+      ArddStoreID adalah platform independen dan tidak berafiliasi, didukung,
+      atau disponsori oleh Roblox Corporation. Seluruh merek dagang adalah milik
+      masing-masing pemiliknya dan digunakan hanya untuk identifikasi.
+    </p>
+
+    <div class="footer-bottom-row">
+      <p>© 2025 <strong>ArddStoreID</strong>. All Rights Reserved.</p>
+
+      <div class="social">
+  <a href="#" title="Instagram">
+    <img src="./assets/images/social/instagram.png" alt="Instagram">
+  </a>
+  <a href="https://discord.gg/ArddStore.ID" title="Discord" target="_blank">
+  <img src="./assets/images/social/discord.png" alt="Discord">
+</a>
+  <a href="#" title="TikTok">
+    <img src="./assets/images/social/tiktok.png" alt="TikTok">
+  </a>
+<a href="https://www.youtube.com/channel/UCS2Y1zaDS9FacLyCTYCFkkg" title="Youtube" target="_blank">
+  <img src="./assets/images/social/youtube.png" alt="Youtube">
+</a>
+
+<a href="https://web.whatsapp.com/send?phone=085755312921" title="Whatsapp" target="_blank">
+  <img src="./assets/images/social/whatsapp.png" alt="Whatsapp">
+</a>
+</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script src="js/categories.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth.js"></script>
+<script>
+const isLogin = localStorage.getItem("login");
+const authBtn = document.getElementById("auth-btn");
+
+if(isLogin === "true" && authBtn){
+  authBtn.style.display = "none";
+}
+</script>
+
+
+<script>
+function logout(){
+  localStorage.removeItem("login");
+  location.reload();
+}
+</script>
+
+
+</body>
+
+</html>
+
+
+
+  <!-- KONTEN LANJUT DI SINI -->
+
+  <!-- JS
+
